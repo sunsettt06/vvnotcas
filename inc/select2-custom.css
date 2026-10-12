@@ -1,0 +1,272 @@
+/* ==========================================================================
+   Virtual Vault Nexus - Select2 Modern Tailwind Theme
+   Matches Maroon (#881337) Palette and Plus Jakarta Sans UI
+   ========================================================================== */
+
+/* Main Container */
+.select2-container {
+  width: 100% !important;
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif !important;
+}
+
+/* Single Selection Box */
+.select2-container--default .select2-selection--single {
+  height: 42px !important;
+  background-color: #f8fafc !important; /* bg-slate-50 */
+  border: 1px solid #e2e8f0 !important; /* border-slate-200 */
+  border-radius: 0.75rem !important; /* rounded-xl */
+  display: flex !important;
+  align-items: center !important;
+  padding: 0 12px !important;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03) !important;
+}
+
+/* Rendered Text */
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+  color: #334155 !important; /* text-slate-700 */
+  font-size: 0.75rem !important; /* text-xs */
+  font-weight: 500 !important;
+  line-height: 40px !important;
+  padding-left: 2px !important;
+  padding-right: 24px !important;
+  width: 100% !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* Placeholder */
+.select2-container--default .select2-selection--single .select2-selection__placeholder {
+  color: #94a3b8 !important; /* text-slate-400 */
+  font-weight: 400 !important;
+}
+
+/* Focus and Open States */
+.select2-container--default.select2-container--open .select2-selection--single,
+.select2-container--default.select2-container--focus .select2-selection--single {
+  background-color: #ffffff !important;
+  border-color: #881337 !important; /* brand-700 */
+  box-shadow: 0 0 0 2px rgba(136, 19, 55, 0.15) !important;
+  outline: none !important;
+}
+
+/* Arrow Icon Container */
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+  height: 40px !important;
+  width: 28px !important;
+  right: 6px !important;
+  top: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow b {
+  border-color: #64748b transparent transparent transparent !important;
+  border-width: 5px 4px 0 4px !important;
+  margin-top: -2px !important;
+  transition: transform 0.2s ease !important;
+}
+
+.select2-container--default.select2-container--open .select2-selection--single .select2-selection__arrow b {
+  border-color: transparent transparent #881337 transparent !important;
+  border-width: 0 4px 5px 4px !important;
+}
+
+/* Clear Selection Button */
+.select2-container--default .select2-selection--single .select2-selection__clear {
+  color: #94a3b8 !important;
+  font-size: 1rem !important;
+  font-weight: bold !important;
+  margin-right: 18px !important;
+  float: right !important;
+  line-height: 40px !important;
+}
+.select2-container--default .select2-selection--single .select2-selection__clear:hover {
+  color: #881337 !important;
+}
+
+/* Dropdown Container */
+.select2-dropdown {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 0.875rem !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.06) !important;
+  overflow: hidden !important;
+  z-index: 99999 !important; /* Ensure always on top of modals */
+  margin-top: 4px !important;
+}
+
+/* Search Box Container */
+.select2-search--dropdown {
+  padding: 8px 10px !important;
+  background-color: #f8fafc !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+}
+
+/* Search Input Field */
+.select2-container--default .select2-search--dropdown .select2-search__field {
+  width: 100% !important;
+  height: 34px !important;
+  padding: 6px 12px !important;
+  font-size: 0.75rem !important;
+  font-family: inherit !important;
+  color: #1e293b !important;
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 0.5rem !important;
+  outline: none !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
+}
+
+.select2-container--default .select2-search--dropdown .select2-search__field:focus {
+  border-color: #881337 !important;
+  box-shadow: 0 0 0 2px rgba(136, 19, 55, 0.15) !important;
+}
+
+/* Results Options List */
+.select2-results__options {
+  max-height: 240px !important;
+  padding: 4px !important;
+  overflow-y: auto !important;
+}
+
+/* Scrollbar for options list */
+.select2-results__options::-webkit-scrollbar {
+  width: 5px;
+}
+.select2-results__options::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 9999px;
+}
+
+/* Each Option */
+.select2-results__option {
+  padding: 7px 10px !important;
+  font-size: 0.75rem !important;
+  line-height: 1.25rem !important;
+  color: #334155 !important;
+  border-radius: 0.5rem !important;
+  margin-bottom: 2px !important;
+  transition: background-color 0.12s ease, color 0.12s ease !important;
+}
+
+/* Highlighted (Hover / Arrow Key Selected) */
+.select2-container--default .select2-results__option--highlighted[aria-selected] {
+  background-color: #881337 !important; /* brand-700 */
+  color: #ffffff !important;
+  font-weight: 500 !important;
+}
+
+/* Currently Active / Selected Option */
+.select2-container--default .select2-results__option[aria-selected="true"] {
+  background-color: #fdf2f4 !important; /* brand-50 */
+  color: #881337 !important;
+  font-weight: 600 !important;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected="true"] {
+  background-color: #700c28 !important; /* brand-800 */
+  color: #ffffff !important;
+}
+
+/* No Results Message */
+.select2-results__message {
+  padding: 12px !important;
+  color: #94a3b8 !important;
+  font-size: 0.75rem !important;
+  text-align: center !important;
+}
+
+/* Compact version for filters / top bars */
+.select2-sm + .select2-container .select2-selection--single {
+  height: 36px !important;
+  border-radius: 0.625rem !important;
+  padding: 0 10px !important;
+}
+.select2-sm + .select2-container .select2-selection--single .select2-selection__rendered {
+  line-height: 34px !important;
+}
+.select2-sm + .select2-container .select2-selection--single .select2-selection__arrow {
+  height: 34px !important;
+}
+
+/* Multi-select box */
+.select2-container--default .select2-selection--multiple {
+  min-height: 42px !important;
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 0.75rem !important;
+  padding: 4px 8px !important;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03) !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 4px !important;
+  align-items: center !important;
+}
+
+.select2-container--default.select2-container--open .select2-selection--multiple,
+.select2-container--default.select2-container--focus .select2-selection--multiple {
+  background-color: #ffffff !important;
+  border-color: #881337 !important;
+  box-shadow: 0 0 0 2px rgba(136, 19, 55, 0.15) !important;
+  outline: none !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__rendered {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 4px !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+  background-color: #fdf2f4 !important;
+  border: 1px solid #f7cfd6 !important;
+  color: #881337 !important;
+  border-radius: 0.5rem !important;
+  padding: 2px 8px !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin: 0 !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove {
+  color: #881337 !important;
+  margin-right: 4px !important;
+  border: none !important;
+  background: transparent !important;
+  font-size: 0.875rem !important;
+  cursor: pointer !important;
+  font-weight: bold !important;
+  line-height: 1 !important;
+  transition: opacity 0.15s ease !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove:hover {
+  opacity: 0.7 !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-search--inline {
+  display: inline-flex !important;
+  align-items: center !important;
+  flex-grow: 1 !important;
+  margin: 0 !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-search--inline .select2-search__field {
+  margin: 0 !important;
+  font-size: 0.75rem !important;
+  color: #1e293b !important;
+  font-family: inherit !important;
+  height: 28px !important;
+  padding: 0 4px !important;
+  min-width: 120px !important;
+}
